@@ -1,0 +1,205 @@
+body {
+    margin: 0; /* Vnější okraj*/
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at 30% 20%, #2b0008, #050000 80%);
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    margin: 20px 60px;
+    padding: 15px 30px;
+    border-radius: 20px; /*Kulaté rohy*/
+
+    display: flex;
+    justify-content: space-between; /* Rovnoměrné roztažení obsahu */
+    align-items: center; /* Svislé centrování */
+
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(20px);
+
+    box-shadow: 0 0 25px rgba(255,0,0,0.2);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 3px; /* Mezery mezi písmeny */
+    background: linear-gradient(90deg, #ff3c3c, #ff9b9b);
+    -webkit-background-clip: text;/* Oříznutí pozadí textem */ 
+    -webkit-text-fill-color: transparent; /* Průhledný text */
+}
+
+.menu a {
+    margin-left: 30px;
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    transition: 0.3s; /* Plynulá animace */
+}
+
+.menu a:hover {
+    color: white;
+}
+
+.menu a.active {
+    color: white;
+}
+
+/* HERO */
+.hero p {
+    max-width: 600px;
+    margin: 20px auto;
+    opacity: 0.8;
+}
+
+/* BOX */
+.container-box {
+    margin: 40px 60px;
+    padding: 80px; /* Vnitřní odsazení */
+    border-radius: 30px; /* Kulaté rohy */
+
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(20px); /* Rozmazání pozadí */
+
+    text-align: center;
+}
+
+.main-title {
+    font-size: 60px;
+    font-weight: 800;
+    background: linear-gradient(90deg, #ff2a2a, #ff7a7a);
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent;
+}
+
+/* FEATURES */
+.features {
+    display: flex;
+    gap: 20px; /* Odstup mezi prvky */
+    margin: 40px 60px;
+}
+
+.glass {
+    background: rgba(255,255,255,0.03);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.box {
+    flex: 1;
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-5px); /* Posun nahoru */
+    box-shadow: 0 0 25px rgba(255,0,0,0.4);
+}
+.product-showcase {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 60px;
+    flex-wrap: wrap; /* Ověření zalamování */
+}
+
+.product {
+    width: 200px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.product img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px; /* Odstup pod obrázkem */
+}
+
+.product:hover {
+    transform: translateY(-10px);
+}
+
+.product img:hover {
+    box-shadow: 0 0 30px rgba(255,0,0,0.4);
+}
+
+/* SECTION */
+.section {
+    display: flex;
+    gap: 30px;
+    margin: 40px 60px;
+    align-items: center; /* Svislé centrování */
+}
+
+/* IMAGE GALLERY */
+.image-box {
+    flex: 1; /* Obrácený poměr */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Dva stejné sloupce */
+    gap: 10px;
+}
+
+.image-box img {
+    width: 100%;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.image-box img:hover {
+    transform: scale(1.05);
+}
+.lead {
+    font-size: 18px;
+    opacity: 0.9; /* Průhlednost */
+    max-width: 700px;
+    margin: 0 auto 20px;
+}
+
+/* HERO PRODUCT BANNER */
+.hero-product {
+    margin: 80px 60px;
+    position: relative;
+    border-radius: 30px;
+    overflow: hidden; /* Oříznutí přetékajícího obsahu */
+    box-shadow: 0 0 40px rgba(255,0,0,0.15);
+}
+
+.hero-product img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover; /* Obrázek přizpůsobí rozměry kontejneru */
+    filter: contrast(1.1) saturate(1.1); /* Zvýšení kontrastu a sytosti */
+}
+
+.hero-product-text {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    max-width: 500px;
+    background: rgba(0,0,0,0.4);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px); /* Rozmazání pozadí */
+}
+
+.hero-product-text h2 {
+    margin: 0;
+    font-size: 28px;
+    color: white;
+}
+
+.hero-product-text p {
+    margin: 10px 0;
+    opacity: 0.85;
+}
+
+.hero-product-text span {
+    font-size: 12px;
+    opacity: 0.6;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 30px;
+    color: rgba(255,255,255,0.4);
+}
